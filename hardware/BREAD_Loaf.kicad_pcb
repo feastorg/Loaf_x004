@@ -451,6 +451,30 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property "MPN" "10129378-910002BLF"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "034dcea3-856e-4cb7-affd-2f69357a61a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0233c548-bc2a-4a3b-b186-5534c8b7c4de")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6aec400b-affe-4d41-80bb-9aabfb1eb85a")
 		(sheetname "/")
 		(sheetfile "BREAD_Loaf.kicad_sch")
@@ -1073,6 +1097,30 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property "MPN" "10129378-910002BLF"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c03fa371-1323-4383-81b2-50841bfcec7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f07dd7ac-c032-40e1-8bac-84bb9e9452cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/5b2d058b-246e-4ead-8648-508a452c022a")
 		(sheetname "/")
 		(sheetfile "BREAD_Loaf.kicad_sch")
@@ -1695,6 +1743,30 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property "MPN" "10129378-910002BLF"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ba326ec-0dc6-49a7-851f-ef75cd0fcc49")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc45cee2-5c8d-404a-8d21-c873769314e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9026bae6-4804-4463-bb5b-1a8419fb2274")
 		(sheetname "/")
 		(sheetfile "BREAD_Loaf.kicad_sch")
@@ -2317,6 +2389,30 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property "MPN" "10129378-910002BLF"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "47182f81-1681-4a28-ace6-252bb5775dcf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1750b6d-b343-4cd1-9e39-1d88db74fa07")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/f3a86d1b-e205-451d-a8ff-d35078b6be1a")
 		(sheetname "/")
 		(sheetfile "BREAD_Loaf.kicad_sch")
@@ -2941,6 +3037,32 @@
 			)
 		)
 		(property ki_fp_filters "BarrelJack*")
+		(property "MPN" "PJ-063AH"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "de38fe8d-25c0-4e63-99ac-a84b5e0d686e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bba19b8c-8081-4a9f-b35c-d867db431073")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/3cad13a4-5cf6-4663-b149-675d601a662e")
 		(sheetname "/")
 		(sheetfile "BREAD_Loaf.kicad_sch")
@@ -3278,6 +3400,32 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property "MPN" "PPTC101LGBN-RC"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "05dd5225-6992-4df8-a163-4bc3cbdd63f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9808c59b-c4da-4724-b070-baca6755ad4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/e4c6235a-8d9c-4a57-afe6-5810aba75b56")
 		(sheetname "/")
 		(sheetfile "BREAD_Loaf.kicad_sch")
@@ -4442,6 +4590,32 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property "MPN" "10129379-910002BLF"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "629ab318-03ae-45ba-830d-af6875c0efa4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "78ab4c8a-4f19-44c3-9d15-511e0c144ed1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/84308162-c93d-4188-bc28-477e8faca233")
 		(sheetname "/")
 		(sheetfile "BREAD_Loaf.kicad_sch")
