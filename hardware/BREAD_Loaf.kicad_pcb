@@ -10,7 +10,7 @@
 	(title_block
 		(title "LOAF_X004")
 		(date "2026-12")
-		(rev "R3")
+		(rev "R4")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -8684,7 +8684,7 @@
 			)
 		)
 	)
-	(gr_text "Loaf Backplane\nLOAF_x004\nC. Brooks\nR3 2026"
+	(gr_text "Loaf Backplane\nLOAF_x004\nC. Brooks\nR4 2026"
 		(at 112.5 123.8 0)
 		(layer "F.SilkS")
 		(uuid "251d03fc-881a-4733-9e6c-d93a158201db")
