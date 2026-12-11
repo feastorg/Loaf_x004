@@ -7121,7 +7121,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+		(property "Footprint" "KMLib_Passives_THT:CP_Radial_D8.0mm_P3.50mm_Horizontal"
 			(at 150.825 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7399,7 +7399,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+		(property "Footprint" "KMLib_Passives_THT:CP_Radial_D8.0mm_P3.50mm_Horizontal"
 			(at 166.065 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
