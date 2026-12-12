@@ -12,7 +12,19 @@
 KIBOT?=kibot
 DEBUG?=
 OUT_DIR=Generated
-EXTRA_OPS=--banner -1 --log $(OUT_DIR)/kibot.log $(DEBUG)
+EXTRA_OPS=--banner -1 --log $(OUT_DIR)/kibot.log -E "SOURCE_STAMP=$(SOURCE_STAMP)" $(DEBUG)
+# bread-infra, for scripts/source_stamp.py: CI checks it out beside the board as _bread-infra.
+# For a local run, point it at a bread-infra clone: make pcb_fab INFRA=../../bread-infra
+INFRA?=../_bread-infra
+# The silkscreen's source stamp (scripts/source_stamp.py): computed once, when make starts and before KiBot
+# writes anything, unless CI has already exported it for the whole job. Quoted when passed: it holds spaces.
+ifeq ($(origin SOURCE_STAMP),undefined)
+SOURCE_STAMP:=$(shell python3 $(INFRA)/scripts/source_stamp.py .. 2>/dev/null)
+ifeq ($(SOURCE_STAMP),)
+$(warning source stamp not computed (is INFRA=$(INFRA) a bread-infra clone?); the silkscreen says UNSTAMPED)
+SOURCE_STAMP:=UNSTAMPED
+endif
+endif
 PRJ_SCH=BREAD_Loaf.kicad_sch
 PRJ_PCB=BREAD_Loaf.kicad_pcb
 
