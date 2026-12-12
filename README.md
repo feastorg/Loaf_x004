@@ -33,8 +33,7 @@ supply blows its loaf's fuse.
 
 ## Fabrication
 
-The files in `hardware/outputs/` are stale: they are the 2024 KiCad 7 board. Take the Gerber and
-drill files for an order from the CI run (KiBot) of the commit being ordered.
+Take the Gerber and drill files for an order from the CI run (KiBot) of the commit being ordered.
 
 ## Documentation
 
