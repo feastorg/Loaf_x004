@@ -33,7 +33,11 @@ supply blows its loaf's fuse.
 
 ## Fabrication
 
-Take the Gerber and drill files for an order from the CI run (KiBot) of the commit being ordered.
+Order a bare board: 2 layers, 1.6 mm, 1 oz copper, green solder mask, white silkscreen, lead-free
+HASL, tented vias, one board per design and no assembly. Every part is soldered by hand.
+
+Take the Gerber and drill files from a CI run (KiBot) on main. The stamp on their silkscreen must end
+in a commit: one that ends in `preview`, `+dirty` or `UNSTAMPED` is not a board to order.
 
 ## Documentation
 
