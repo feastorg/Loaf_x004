@@ -7948,7 +7948,7 @@
 		)
 	)
 	(gr_text "INT"
-		(at 167.571428 108.6 -45)
+		(at 167.571428 106.05 -45)
 		(layer "F.SilkS")
 		(uuid "96b582d5-1bbe-4443-bc9a-b03efc3f2c92")
 		(effects
@@ -8036,7 +8036,7 @@
 		)
 	)
 	(gr_text "SYNC"
-		(at 168.2 106.05 -45)
+		(at 168.2 108.6 -45)
 		(layer "F.SilkS")
 		(uuid "3149ea3b-37bf-4014-ac96-3b5e48be52c4")
 		(effects
@@ -8058,7 +8058,7 @@
 		)
 	)
 	(gr_text "INT"
-		(at 49.895238 108.4 0)
+		(at 49.895238 105.85 0)
 		(layer "F.SilkS")
 		(uuid "05d73592-316c-4f6f-8445-61c94a453a7c")
 		(effects
@@ -8146,7 +8146,7 @@
 		)
 	)
 	(gr_text "SYNC"
-		(at 50.52381 105.85 0)
+		(at 50.52381 108.4 0)
 		(layer "F.SilkS")
 		(uuid "ca613eca-94df-4db0-a517-2a8c1eafdb04")
 		(effects
@@ -8168,7 +8168,7 @@
 		)
 	)
 	(gr_text "INT"
-		(at 62.790476 108.4 0)
+		(at 62.790476 105.85 0)
 		(layer "F.SilkS")
 		(uuid "661437db-a9be-4306-9ab2-42a16f402afb")
 		(effects
@@ -8256,7 +8256,7 @@
 		)
 	)
 	(gr_text "SYNC"
-		(at 63.419048 105.85 0)
+		(at 63.419048 108.4 0)
 		(layer "F.SilkS")
 		(uuid "3989c527-542e-452f-9575-f227c55b12c2")
 		(effects
@@ -8278,7 +8278,7 @@
 		)
 	)
 	(gr_text "INT"
-		(at 93.040476 108.4 0)
+		(at 93.040476 105.85 0)
 		(layer "F.SilkS")
 		(uuid "0426a359-9c5f-4df7-b682-92b4fea461f1")
 		(effects
@@ -8366,7 +8366,7 @@
 		)
 	)
 	(gr_text "SYNC"
-		(at 93.669048 105.85 0)
+		(at 93.669048 108.4 0)
 		(layer "F.SilkS")
 		(uuid "f113b27c-ec6b-430b-8c40-d4e0d6c43472")
 		(effects
@@ -8388,7 +8388,7 @@
 		)
 	)
 	(gr_text "INT"
-		(at 123.559523 108.3 0)
+		(at 123.559523 105.75 0)
 		(layer "F.SilkS")
 		(uuid "65e4df2c-082d-40b5-aaf4-4b2e5e31d459")
 		(effects
@@ -8476,7 +8476,7 @@
 		)
 	)
 	(gr_text "SYNC"
-		(at 124.188095 105.75 0)
+		(at 124.188095 108.3 0)
 		(layer "F.SilkS")
 		(uuid "8c5568c2-e834-4bc6-ba5e-3de833e202cb")
 		(effects
@@ -8498,7 +8498,7 @@
 		)
 	)
 	(gr_text "INT"
-		(at 153.559523 108.3 0)
+		(at 153.559523 105.75 0)
 		(layer "F.SilkS")
 		(uuid "eed5dab7-2e97-4a59-8454-35a1d67b9cdd")
 		(effects
@@ -8586,7 +8586,7 @@
 		)
 	)
 	(gr_text "SYNC"
-		(at 154.188095 105.75 0)
+		(at 154.188095 108.3 0)
 		(layer "F.SilkS")
 		(uuid "fc40007f-6a6b-4753-93bd-07a4f4c2de07")
 		(effects
@@ -8607,7 +8607,7 @@
 			)
 		)
 	)
-	(gr_text "Loaf Backplane\nLOAF_x004\nC. Brooks\nR4 2026"
+	(gr_text "Loaf Backplane\nLOAF_x004\nR4 2026"
 		(at 112.5 123.8 0)
 		(layer "F.SilkS")
 		(uuid "251d03fc-881a-4733-9e6c-d93a158201db")
