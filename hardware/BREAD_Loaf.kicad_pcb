@@ -8045,7 +8045,7 @@
 		(uuid "195fccef-5c11-42ec-abe8-93e5788e7293")
 	)
 	(gr_text "${SOURCE_STAMP}"
-		(at 110.3 101.5 90)
+		(at 110.1 101.5 90)
 		(layer "F.SilkS")
 		(uuid "ec56004b-6238-568d-9270-11ae960b412c")
 		(effects
