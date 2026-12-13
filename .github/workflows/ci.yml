@@ -12,7 +12,7 @@ on:
 
 jobs:
   validate:
-    uses: feastorg/bread-infra/.github/workflows/validate-manifest.yml@v1.18.0
+    uses: feastorg/bread-infra/.github/workflows/validate-manifest.yml@v1.19.1
     with:
       manifest_path: loaf.yaml
       schema_ref: schema-v2.0
