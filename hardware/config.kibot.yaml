@@ -172,7 +172,6 @@ outputs:
       format: png
       dpi: 300
       bottom: true
-      mirror: true
       output: "board_bottom.png"
 
 # Default values for the @NAME@ tags above; `kibot -E NAME=value` overrides them.
