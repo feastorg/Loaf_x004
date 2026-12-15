@@ -35,6 +35,10 @@ to the Loaf.*
   `SCL` and `SDA` there. On the design in `hardware/` position 1 is also the
   square pad. A plug one position off puts the Loaf's +12 V where GND should
   be.
+- **No labels beside the header?** With the supply off, check continuity
+  against a Slice slot header, whose pin 1 is its square pad: chain-header
+  position 3 connects to slot pin 3 (SCL), and position 1 to slot pin 1
+  (GND).
 - **Leave positions 2 and 9 empty.** They carry the Loaf's +12 V supply.
 - **Power for the shifter.** The Pi's 5 V supplies the shifter's HV side and
   the Pi's 3.3 V its LV side; nothing on the Loaf powers the shifter.
