@@ -1,0 +1,42 @@
+# A Raspberry Pi controller on the Loaf through a BSS138 level shifter.
+# Source of pi-shifted.svg: `wireviz -f s pi-shifted.yml` (WireViz 0.4.1).
+# Wire colours are a suggested scheme.
+
+connectors:
+  Pi:
+    type: Raspberry Pi 4
+    subtype: 40-pin GPIO header (male)
+    pins: [1, 2, 3, 5, 6]
+    pinlabels: [3V3, 5V, SDA (GPIO2), SCL (GPIO3), GND]
+    notes: Only the five pins used are shown.
+  Shifter:
+    type: 4-channel BSS138 level shifter board
+    subtype: 10 kΩ pull-ups, per channel, to LV and to HV
+    pins: [LV1, LV2, LV, LV GND, LV3, LV4, HV1, HV2, HV, HV GND, HV3, HV4]
+    notes: LVn and HVn are one channel. Channels 3 and 4 unused. The two GND pins are usually joined on the board; check with a meter.
+  Loaf:
+    type: x004 Loaf chain header
+    subtype: 1x10 male, right-angle, Slice Interface 1 positions
+    pins: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    pinlabels: [GND, +12V, SCL, SDA, GND, E_STOP, INT, SYNC, +12V, GND]
+    notes: Positions in SI1 order, from the end labelled GND, 12V, SCL, SDA. Positions 2 and 9 carry +12 V; no wire lands on them.
+
+cables:
+  Pi to shifter:
+    type: Dupont, female-female
+    wirecount: 5
+    colors: [OG, RD, BU, YE, BK]
+  Shifter to Loaf:
+    type: Dupont, female-female
+    wirecount: 3
+    colors: [YE, BU, BK]
+
+connections:
+  -
+    - Pi: [1, 2, 3, 5, 6]
+    - Pi to shifter: [1-5]
+    - Shifter: [LV, HV, LV2, LV1, LV GND]
+  -
+    - Shifter: [HV1, HV2, HV GND]
+    - Shifter to Loaf: [1-3]
+    - Loaf: [3, 4, 1]
