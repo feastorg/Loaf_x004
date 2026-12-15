@@ -15,11 +15,11 @@ connectors:
     pins: [LV1, LV2, LV, LV GND, LV3, LV4, HV1, HV2, HV, HV GND, HV3, HV4]
     notes: LVn and HVn are one channel. Channels 3 and 4 unused. The two GND pins are usually joined on the board; check with a meter.
   Loaf:
-    type: x004 Loaf chain header (J1 on R2, J2 on R4)
+    type: x004 Loaf chain header
     subtype: 1x10 male, right-angle, Slice Interface 1 positions
     pins: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     pinlabels: [GND, +12V, SCL, SDA, GND, E_STOP, INT, SYNC, +12V, GND]
-    notes: Positions in SI1 order, not KiCad pad numbers. Positions 2 and 9 carry +12 V; no wire lands on them.
+    notes: Positions in SI1 order, from the end labelled GND, 12V, SCL, SDA. Positions 2 and 9 carry +12 V; no wire lands on them.
 
 cables:
   Pi to shifter:

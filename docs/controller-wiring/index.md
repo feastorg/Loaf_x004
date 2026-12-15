@@ -9,10 +9,9 @@ The Loaf is passive: a Raspberry Pi controller joins its bus at the chain
 header, the right-angle 1x10 male header at the Loaf's end, which carries the
 Slice Interface 1 pin map
 ([SI1](https://github.com/feastorg/bread-infra/blob/main/spec/slice/slice-interface-1.md)).
-It is J1 on the built R2 board (silkscreen `LOAF_x04 R2 2024`) and J2 on the
-current design in `hardware/` (silkscreen `R4 2026`, not yet built).
-Positions below count along the header in SI1 order, which is the same on
-both.
+Its reference differs between board revisions (J2 on the design in
+`hardware/`), so the steps below go by the header's silkscreen labels and
+count positions along it in SI1 order.
 The Pi's I²C pins are 3.3 V. Through a level shifter, as below, the bus runs
 at 5 V, the level of the ATmega328P (Arduino Nano) Slices. Why, and what the
 bus level does without a shifter, is in SI1's
@@ -33,13 +32,10 @@ to the Loaf.*
 - **Find position 1.** Both ends of the header are labelled `GND`. Position
   1 is the end where the silkscreen beside the header reads `GND`, `12V`,
   `SCL`, `SDA` in turn; land the three wires on the positions labelled `GND`,
-  `SCL` and `SDA` there. On R4 position 1 is also the square pad. A plug one
-  position off puts the Loaf's +12 V where GND should be.
+  `SCL` and `SDA` there. On the design in `hardware/` position 1 is also the
+  square pad. A plug one position off puts the Loaf's +12 V where GND should
+  be.
 - **Leave positions 2 and 9 empty.** They carry the Loaf's +12 V supply.
-- **Revisions differ in labels, not positions.** On R2, J1's pads are all
-  round, its KiCad pad numbers run the other way (position 3, SCL, is pad 8),
-  and its silkscreen swaps the `INT` and `SYNC` labels at positions 7 and 8.
-  None of that moves GND, SCL or SDA.
 - **Power for the shifter.** The Pi's 5 V supplies the shifter's HV side and
   the Pi's 3.3 V its LV side; nothing on the Loaf powers the shifter.
 - **Signals.** SCL: Pi pin 5 to LV1, HV1 to position 3. SDA: Pi pin 3 to
@@ -60,9 +56,8 @@ to the Loaf.*
 Configure the Pi's I²C rate and core clock as in CRUMBS'
 [The I²C bus](https://github.com/feastorg/CRUMBS/blob/main/docs/platform-setup.md#the-ic-bus).
 CRUMBS calls this wiring the
-[shifted bus](https://github.com/feastorg/CRUMBS/blob/main/docs/platform-setup.md#the-shifted-bus).
-The Slice_RLHT and Slice_DCMT bench records from October and November 2026
-were taken on it, on an R2 board.
+[shifted bus](https://github.com/feastorg/CRUMBS/blob/main/docs/platform-setup.md#the-shifted-bus)
+and records which measurements were taken on it.
 
 The drawing's source is `pi-shifted.yml`, next to this page. Regenerate the
 SVG with [WireViz](https://github.com/wireviz/WireViz) 0.4.1 from this
