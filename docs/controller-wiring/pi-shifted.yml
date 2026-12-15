@@ -1,5 +1,5 @@
 # A Raspberry Pi controller on the Loaf through a BSS138 level shifter.
-# Source of docs/controller-wiring/pi-shifted.svg: `wireviz -f s pi-shifted.yml`.
+# Source of pi-shifted.svg: `wireviz -f s pi-shifted.yml` (WireViz 0.4.1).
 # Wire colours are a suggested scheme.
 
 connectors:
@@ -12,9 +12,8 @@ connectors:
   Shifter:
     type: 4-channel BSS138 level shifter board
     subtype: 10 kΩ pull-ups, per channel, to LV and to HV
-    pins: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
-    pinlabels: [LV1, LV2, LV, GND, LV3, LV4, HV1, HV2, HV, GND, HV3, HV4]
-    notes: LVn and HVn are one channel. The two GND pins are one net. Channels 3 and 4 unused.
+    pins: [LV1, LV2, LV, LV GND, LV3, LV4, HV1, HV2, HV, HV GND, HV3, HV4]
+    notes: LVn and HVn are one channel. Channels 3 and 4 unused. The two GND pins are usually joined on the board; check with a meter.
   Loaf J2:
     type: Loaf_x004 chain header J2
     subtype: 1x10 male, Slice Interface 1
@@ -36,8 +35,8 @@ connections:
   -
     - Pi: [1, 2, 3, 5, 6]
     - Pi to shifter: [1-5]
-    - Shifter: [3, 9, 2, 1, 4]
+    - Shifter: [LV, HV, LV2, LV1, LV GND]
   -
-    - Shifter: [7, 8, 10]
+    - Shifter: [HV1, HV2, HV GND]
     - Shifter to Loaf: [1-3]
     - Loaf J2: [3, 4, 1]
