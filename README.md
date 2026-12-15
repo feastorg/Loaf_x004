@@ -8,7 +8,7 @@ Four-Slice Loaf/backplane for building a BREAD from compatible Slices.
 
 ## Usage
 
-A Raspberry Pi controller joins the bus at the chain header J2, through a level shifter: see
+A Raspberry Pi controller joins the bus at the chain header, through a level shifter: see
 [Controller wiring](docs/controller-wiring/index.md).
 
 ## Power
