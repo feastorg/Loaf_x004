@@ -61,7 +61,7 @@ Configure the Pi's I²C rate and core clock as in CRUMBS'
 [The I²C bus](https://github.com/feastorg/CRUMBS/blob/main/docs/platform-setup.md#the-ic-bus).
 CRUMBS calls this wiring the
 [shifted bus](https://github.com/feastorg/CRUMBS/blob/main/docs/platform-setup.md#the-shifted-bus)
-and records which measurements were taken on it.
+and records which Slice bench records were taken on it.
 
 The drawing's source is `pi-shifted.yml`, next to this page. Regenerate the
 SVG with [WireViz](https://github.com/wireviz/WireViz) 0.4.1 from this
