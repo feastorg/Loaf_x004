@@ -24,7 +24,7 @@ Supply: 12 V ±10 % (10.8-13.2 V), centre positive, into J1 (Same Sky PJ-063AH, 
 
 **Never plug in a laptop supply:** a 19 V brick often fits the same jack. D1 clamps from 16.7 to
 18.5 V, so at 19 V it carries 2 to 7 A and turns 40 to 140 W into heat, in a part that can shed about
-5 W. A 90 W brick gives under 5 A, so F1 does not open. The Slices take 15 V at most.
+5 W. A 90 W brick gives under 5 A, so F1 does not open.
 
 Continuous budget: **6 A** for the loaf and everything chained from it. That is 1.5 A per slot on
 average, or any mix that totals 6 A. The 8 A jack and fuse set the limit (the fuse at 75 % for

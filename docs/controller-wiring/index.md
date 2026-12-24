@@ -60,11 +60,15 @@ the shifter to the Loaf. Three more make the [e-stop chain](#e-stop).*
 ## E-stop
 
 **Without this chain the stack stays stopped.** Bus pin 6 LOW, or open, means
-stop. Every Slice pulls the line to ground through about 100 kΩ, and the Loaf
+stop. Every G3 Slice pulls the line to ground through about 100 kΩ, and the Loaf
 puts nothing on it, so the chain has to feed it:
 
     +5 V  ->  1 kΩ  ->  normally closed stop contacts, in series  ->  position 6 (E_STOP)
 
+- **This works only if every Slice is G3 with its BENCH jumper open.** A G2
+  Slice_DCMT or Slice_RLHT, or one closed BENCH jumper, holds an open chain at
+  run. Such a stack stops only when the line is pulled LOW or the Loaf's power
+  is cut.
 - **+5 V** comes from the Pi's pin 4, a second 5 V pin. The current is 5 mA at
   most.
 - **Never leave the 1 kΩ out.** Anything that pulls the line LOW would then
