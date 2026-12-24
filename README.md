@@ -18,6 +18,35 @@ header: see [E-stop](docs/controller-wiring/index.md#e-stop).
 Seat and remove Slices with the supply off, and with the printed guide of the case's backplane part
 on the Loaf. Without the guide a Slice can go in one pin off, which puts +12 V on a signal pin.
 
+### Switching on
+
+1. With the supply off, seat the Slices and connect their own supplies and loads.
+2. Press the stop, then switch the Loaf on. Some parts start with the 12 V, whatever the stop says:
+   Slice_IAQM's heaters and Slice_AQEC's excitation, for example.
+3. Check the stack, then release the stop. Some hardware comes on at that moment without a command:
+   Slice_STEP's motors take holding current and Slice_SERV's servos get power.
+
+**A crashed controller does not stop the stack.** The e-stop line is fed from the controller's +5 V,
+so a controller that hangs but keeps its power holds the line at run. Most Slices have no command
+timeout and carry on with their last command. Keep a stop button within reach. For an automatic
+stop, let something independent of the controller's program open the line or pull it LOW.
+
+### Slot order
+
+- Put the Slices that get hot (STEP, DCMT, BUCK, IOCT, LEPD, IAQM) at one end, with an empty slot
+  beside them. A closed case between two others cools mostly through its edges. How warm it gets is
+  estimated, not measured.
+- Put probe and thermocouple Slices at the other end.
+- Put mains Slices (RLAY, RLHT, VCAC) at one end with an empty slot beside them, and tie their mains
+  cables apart from all others. Their READMEs say when mains may be connected at all.
+
+### Finding a dead Slice
+
+A Slice that has lost its 5 V can hold SCL and SDA low, so that no Slice answers. It can also pull the
+e-stop line to a level that some Slices read as stop and others as run (calculated, not measured). If
+the bus is dead, or only some Slices show a stop, switch the Loaf off, take out half of the Slices and
+try again. Repeat with the half that fails until one is left.
+
 ## Power
 
 Supply: 12 V ±10 % (10.8-13.2 V), centre positive, into J1 (Same Sky PJ-063AH, 2.0 mm centre pin).
@@ -29,6 +58,25 @@ Supply: 12 V ±10 % (10.8-13.2 V), centre positive, into J1 (Same Sky PJ-063AH, 
 Continuous budget: **6 A** for the loaf and everything chained from it. That is 1.5 A per slot on
 average, or any mix that totals 6 A. The 8 A jack and fuse set the limit (the fuse at 75 % for
 continuous load).
+
+**Add up the worst-case +12V current of every Slice, and keep the sum at 6 A or less.** Nothing else
+warns you: F1 is an 8 A fuse and does not open between 6 and 8 A. The large ones:
+
+| Slice | Typical | Worst | When |
+| --- | --- | --- | --- |
+| STEP | 1.2 A | 3.0 A | J5 at 12V. At CUSTOM the motors take nothing from the Loaf |
+| DCMT | 1.0 A | 3.1 A | both motors on BUS, 1.5 A each. On EXT they take nothing from the Loaf |
+| BUCK | 1.0 A | 3.0 A | 3 A out at full duty |
+| IOCT | 0.4 A | 2.1 A | field supply taken from the bus (JP1 at 2-3) |
+| USBP | 0.5 A | 1.4 A | four ports at their limits |
+| SERV | 0.3 A | 1.4 A | servos on the bus supply, 2 A at 6.1 V |
+| STPC | 0.2 A | 0.9 A | its motors have their own supply |
+| IAQM, FPSG | 0.5 A, 0.3 A | 0.6 A each | |
+
+Every other Slice takes 0.3 A or less. A PRTO or TEMP board takes what you build on it. The typical
+figures are estimates, and the worst ones are the Slices' own ratings plus their logic: none is
+measured. STEP and BUCK alone can reach 6 A. STEP, BUCK, DCMT and SERV reach 10.5 A at worst, 3.5 A
+typically: then feed STEP and DCMT from their own terminals.
 
 **Through a chain connector: 5 A** for all the loaves behind it. It carries +12V on two 3 A contacts,
 which do not share the current evenly.
