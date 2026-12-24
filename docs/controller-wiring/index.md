@@ -1,6 +1,6 @@
 ---
 title: "Controller wiring"
-description: "Wiring a Raspberry Pi controller to the x004 Loaf's chain header through a level shifter."
+description: "Wiring a Raspberry Pi controller and the e-stop chain to the x004 Loaf's chain header."
 ---
 
 # Controller wiring
@@ -23,10 +23,10 @@ their SDA and SCL. SI1 lists those Slices under
 
 ## Through a BSS138 level shifter
 
-![A Raspberry Pi 4's 40-pin header wired to a 4-channel BSS138 level-shifter board, and the board to the x004 Loaf's chain header. Pi pin 1 (3V3) to LV, pin 2 (5V) to HV, pin 3 (SDA) to LV2, pin 5 (SCL) to LV1, pin 6 (GND) to GND. HV1 to chain-header position 3 (SCL), HV2 to position 4 (SDA), GND to position 1. Positions 2 and 9 carry +12 V and have no wire.](pi-shifted.svg)
+![A Raspberry Pi 4's 40-pin header wired to a 4-channel BSS138 level-shifter board, and the board to the x004 Loaf's chain header. Pi pin 1 (3V3) to LV, pin 2 (5V) to HV, pin 3 (SDA) to LV2, pin 5 (SCL) to LV1, pin 6 (GND) to GND. HV1 to chain-header position 3 (SCL), HV2 to position 4 (SDA), GND to position 1. Positions 2 and 9 carry +12 V and have no wire. The e-stop chain: Pi pin 4 (5V) through a 1 kΩ resistor and the normally closed stop contacts to position 6 (E_STOP).](pi-shifted.svg)
 
-*Eight Dupont wires: five from the Pi to the shifter, three from the shifter
-to the Loaf.*
+*Eight Dupont wires for the bus: five from the Pi to the shifter, three from
+the shifter to the Loaf. Three more make the [e-stop chain](#e-stop).*
 
 - **Wire with the Loaf's supply off.**
 - **Find position 1.** Both ends of the header are labelled `GND`. Position
@@ -56,6 +56,37 @@ to the Loaf.*
   Slices add is in SI1.
 - **Colours** in the drawing are a suggested scheme; use any, as long as
   each signal keeps one colour end to end.
+
+## E-stop
+
+**Without this chain the stack stays stopped.** Bus pin 6 LOW, or open, means
+stop. Every Slice pulls the line to ground through about 100 kΩ, and the Loaf
+puts nothing on it, so the chain has to feed it:
+
+    +5 V  ->  1 kΩ  ->  normally closed stop contacts, in series  ->  position 6 (E_STOP)
+
+- **+5 V** comes from the Pi's pin 4, a second 5 V pin. The current is 5 mA at
+  most.
+- **Never leave the 1 kΩ out.** Anything that pulls the line LOW would then
+  short the 5 V supply.
+- **Use normally closed contacts, all in series.** Pressing one, a broken wire
+  or an unplugged chain opens the line, which reads LOW: stop. So does a Pi that
+  loses its 5 V.
+- **Never connect a Pi GPIO to this line.** It is at 5 V, which damages a 3.3 V
+  pin, and a pin driven HIGH would hold an open chain at run.
+- **Not through a spare channel of the level shifter either.** Its 10 kΩ
+  pull-up to 5 V would hold an open chain at run.
+- **To stop from the controller,** pull the line LOW through an open-drain
+  transistor, such as a BSS138 with its source at GND, its drain at position 6
+  and nothing pulling the drain up.
+- **Several chained loaves** share the line: one chain feeds them all.
+
+The rule and its reasons are in bread-infra's
+[Slice firmware, E-stop polarity](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-polarity).
+A stop is one signal line that the Slices read: it is not a rated safety
+function, and it does not remove the 12 V.
+
+## The Pi's bus and the drawing
 
 Configure the Pi's I²C rate and core clock as in CRUMBS'
 [The I²C bus](https://github.com/feastorg/CRUMBS/blob/main/docs/platform-setup.md#the-ic-bus).

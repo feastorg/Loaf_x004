@@ -1,4 +1,4 @@
-# A Raspberry Pi controller on the Loaf through a BSS138 level shifter.
+# A Raspberry Pi controller on the Loaf through a BSS138 level shifter, and the e-stop chain.
 # Source of pi-shifted.svg: `wireviz -f s pi-shifted.yml` (WireViz 0.4.1).
 # Wire colours are a suggested scheme.
 
@@ -6,14 +6,23 @@ connectors:
   Pi:
     type: Raspberry Pi 4
     subtype: 40-pin GPIO header (male)
-    pins: [1, 2, 3, 5, 6]
-    pinlabels: [3V3, 5V, SDA (GPIO2), SCL (GPIO3), GND]
-    notes: Only the five pins used are shown.
+    pins: [1, 2, 3, 4, 5, 6]
+    pinlabels: [3V3, 5V, SDA (GPIO2), 5V, SCL (GPIO3), GND]
+    notes: Only the six pins used are shown. No GPIO ever connects to E_STOP.
   Shifter:
     type: 4-channel BSS138 level shifter board
     subtype: 10 kΩ pull-ups, per channel, to LV and to HV
     pins: [LV1, LV2, LV, LV GND, LV3, LV4, HV1, HV2, HV, HV GND, HV3, HV4]
     notes: LVn and HVn are one channel. Channels 3 and 4 unused. The two GND pins are usually joined on the board; check with a meter.
+  Resistor:
+    type: 1 kΩ resistor
+    pins: [1, 2]
+    notes: Never leave it out.
+  Stop:
+    type: Stop contacts
+    subtype: normally closed, all in series
+    pins: [1, 2]
+    pinlabels: [in, out]
   Loaf:
     type: x004 Loaf chain header
     subtype: 1x10 male, right-angle, Slice Interface 1 positions
@@ -30,6 +39,18 @@ cables:
     type: Dupont, female-female
     wirecount: 3
     colors: [YE, BU, BK]
+  Chain 1:
+    type: Any wire
+    wirecount: 1
+    colors: [RD]
+  Chain 2:
+    type: Any wire
+    wirecount: 1
+    colors: [WH]
+  Chain 3:
+    type: Any wire
+    wirecount: 1
+    colors: [WH]
 
 connections:
   -
@@ -40,3 +61,15 @@ connections:
     - Shifter: [HV1, HV2, HV GND]
     - Shifter to Loaf: [1-3]
     - Loaf: [3, 4, 1]
+  -
+    - Pi: [4]
+    - Chain 1: [1]
+    - Resistor: [1]
+  -
+    - Resistor: [2]
+    - Chain 2: [1]
+    - Stop: [1]
+  -
+    - Stop: [2]
+    - Chain 3: [1]
+    - Loaf: [6]
