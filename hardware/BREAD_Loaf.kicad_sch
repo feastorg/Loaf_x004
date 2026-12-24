@@ -6355,7 +6355,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.aosmd.com/res/datasheets/AOD403.pdf"
 			(at 48.26 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
