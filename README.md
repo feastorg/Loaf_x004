@@ -37,7 +37,10 @@ Protection on J1, all on the underside:
 
 - F1, an 8 A very fast fuse (Littelfuse 0453008.MR). It is soldered: replace it with the same part.
 - Q1, a P-FET (AOS AOD403) for reverse polarity. A reversed supply does nothing to a loaf that has
-  no other supply.
+  no other supply. **If a slice has its own supply, or a laptop on its USB, and it
+  shares its negative with this one,** a reversed plug shorts through that slice's bus pins, and
+  neither Q1 nor F1 is in the path. Check that the plug is centre positive with a meter before
+  connecting.
 - D1, a 15 V TVS (SMBJ15A) that clamps the bus at 24.4 V or less.
 - C1 and C2, 660 µF of bulk capacitance (2 x 330 µF 25 V, laid flat).
 
