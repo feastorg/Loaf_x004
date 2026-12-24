@@ -42,7 +42,8 @@ Protection on J1, all on the underside:
   neither Q1 nor F1 is in the path. Check that the plug is centre positive with a meter before
   connecting.
 - D1, a 15 V TVS (SMBJ15A) that clamps the bus at 24.4 V or less.
-- C1 and C2, 660 µF of bulk capacitance (2 x 330 µF 25 V, laid flat).
+- C1 and C2, 660 µF of bulk capacitance (2 x 330 µF 25 V, laid flat). They are
+  polarised: the long lead (+) goes in the square pad, beside the "+".
 
 **One supply per chain.** Plug the supply into one loaf and leave J1 empty on the others. The
 whole chain's load stays at or under 6 A. Never connect a second supply to a chained loaf: Q1
