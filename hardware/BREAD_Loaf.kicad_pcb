@@ -6702,7 +6702,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.aosmd.com/res/datasheets/AOD403.pdf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -7936,6 +7936,75 @@
 		(layer "User.4")
 		(uuid "195fccef-5c11-42ec-abe8-93e5788e7293")
 	)
+	(gr_text "12V DC ONLY"
+		(at 87.5 117 0)
+		(layer "F.SilkS")
+		(uuid "372b9da8-d025-4c66-a959-d60efccc58ed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "CENTRE +, 6A MAX"
+		(at 87.5 118.5 0)
+		(layer "F.SilkS")
+		(uuid "b2f884b4-93c4-4ddc-baad-2691765a1cbf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "12V DC, 6A MAX"
+		(at 88 125.7 0)
+		(layer "F.SilkS")
+		(uuid "63f9baef-c43a-468c-9537-baceeca7dfa9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "12V DC ONLY"
+		(at 70.3 115.4 0)
+		(layer "B.SilkS")
+		(uuid "0f006ce7-ee81-429b-b33e-1caff47a93cc")
+		(effects
+			(font
+				(size 1.6 1.6)
+				(thickness 0.24)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "CENTRE +, 6A MAX"
+		(at 70.3 117.8 0)
+		(layer "B.SilkS")
+		(uuid "33992529-104f-4662-b52c-0c77b3e2ad2e")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "8A"
+		(at 91.4 110.75 0)
+		(layer "B.SilkS")
+		(uuid "d05a53ae-4d83-4ce2-859f-eb01a137c2d5")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+			(justify mirror)
+		)
+	)
 	(gr_text "${SOURCE_STAMP}"
 		(at 110.1 101.5 90)
 		(layer "F.SilkS")
@@ -7948,111 +8017,111 @@
 		)
 	)
 	(gr_text "INT"
-		(at 167.571428 106.05 -45)
+		(at 168.1 106.05 -60)
 		(layer "F.SilkS")
 		(uuid "96b582d5-1bbe-4443-bc9a-b03efc3f2c92")
 		(effects
 			(font
-				(size 0.6 0.6)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
 	)
 	(gr_text "12V"
-		(at 167.761905 93.35 -45)
+		(at 168.1 93.35 -60)
 		(layer "F.SilkS")
 		(uuid "da032c84-b756-4820-b9e8-bec8832af1a5")
 		(effects
 			(font
-				(size 0.6 0.6)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
 	)
 	(gr_text "SCL"
-		(at 167.761905 95.9 -45)
+		(at 168.1 95.9 -60)
 		(layer "F.SilkS")
 		(uuid "436752a1-d6db-42f7-a631-b7343d8de295")
 		(effects
 			(font
-				(size 0.6 0.6)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
 	)
 	(gr_text "12V"
-		(at 167.761905 111.15 -45)
+		(at 168.1 111.15 -60)
 		(layer "F.SilkS")
 		(uuid "254f7773-96b1-4483-829d-d672b92e535b")
 		(effects
 			(font
-				(size 0.6 0.6)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
 	)
 	(gr_text "SDA"
-		(at 167.780952 98.45 -45)
+		(at 168.1 98.45 -60)
 		(layer "F.SilkS")
 		(uuid "f494e0ab-e0ed-4c06-85fe-da42658efa82")
 		(effects
 			(font
-				(size 0.6 0.6)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
 	)
 	(gr_text "GND"
-		(at 167.87619 90.8 -45)
+		(at 168.1 90.8 -60)
 		(layer "F.SilkS")
 		(uuid "de09f7be-87a7-4508-bcdd-e064438af712")
 		(effects
 			(font
-				(size 0.6 0.6)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
 	)
 	(gr_text "GND"
-		(at 167.87619 101 -45)
+		(at 168.1 101 -60)
 		(layer "F.SilkS")
 		(uuid "5e19e403-3372-4523-adf2-4dac53aa23f6")
 		(effects
 			(font
-				(size 0.6 0.6)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
 	)
 	(gr_text "GND"
-		(at 167.87619 113.65 -45)
+		(at 168.1 113.65 -60)
 		(layer "F.SilkS")
 		(uuid "6b5760e9-639e-4456-92ad-b3c0d3df14ba")
 		(effects
 			(font
-				(size 0.6 0.6)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
 	)
 	(gr_text "SYNC"
-		(at 168.2 108.6 -45)
+		(at 168.1 108.6 -60)
 		(layer "F.SilkS")
 		(uuid "3149ea3b-37bf-4014-ac96-3b5e48be52c4")
 		(effects
 			(font
-				(size 0.6 0.6)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
 	)
 	(gr_text "ESTOP"
-		(at 168.523809 103.5 -45)
+		(at 168.1 103.5 -60)
 		(layer "F.SilkS")
 		(uuid "5ffe0f46-00fa-472b-9fde-ad28ffa8330f")
 		(effects
 			(font
-				(size 0.6 0.6)
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 		)
