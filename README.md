@@ -18,6 +18,17 @@ header: see [E-stop](docs/controller-wiring/index.md#e-stop).
 Seat and remove Slices with the supply off, and with the printed guide of the case's backplane part
 on the Loaf. Without the guide a Slice can go in one pin off, which puts +12 V on a signal pin.
 
+### Joining loaves
+
+J2 and J7, the chain connectors, have no key. A joint one pin off puts +12V on GND and on SCL or
+SYNC, and a 12 V, 6 A supply does not open F1, an 8 A fuse.
+
+1. **Join loaves with every supply off,** also USB and the Slices' own supplies.
+2. Push them together with the side edges of the boards in one line. No pin may stand free.
+3. **Before you switch on, measure from +12V to GND** on a free chain connector, positions 2 and 1,
+   with the red lead on +12V. The reading climbs while the capacitors charge. If it stays near 0 Ω,
+   the joint may be one pin off: do not switch on.
+
 ### Switching on
 
 1. With the supply off, seat the Slices and connect their own supplies and loads.
@@ -82,7 +93,9 @@ measured. STEP and BUCK alone can reach 6 A. STEP, BUCK, DCMT and SERV reach 10.
 typically: then feed STEP and DCMT from their own terminals.
 
 **Through a chain connector: 5 A** for all the loaves behind it. It carries +12V on two 3 A contacts,
-which do not share the current evenly.
+which do not share the current evenly. **If one of the two loses contact, the other carries all of it,
+and nothing shows that.** Up to 3 A one contact is enough. Above 3 A, check the connector after an
+hour at load, by touch or with a thermometer. If it is hot, switch off, and clean and rejoin it.
 
 Protection on J1, all on the underside:
 
