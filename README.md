@@ -43,9 +43,12 @@ stop, let something independent of the controller's program open the line or pul
 ### Finding a dead Slice
 
 A Slice that has lost its 5 V can hold SCL and SDA low, so that no Slice answers. It can also pull the
-e-stop line to a level that some Slices read as stop and others as run (calculated, not measured). If
-the bus is dead, or only some Slices show a stop, switch the Loaf off, take out half of the Slices and
-try again. Repeat with the half that fails until one is left.
+e-stop line to a level that some Slices read as stop and others as run (calculated, not measured).
+
+If the bus is dead, or only some Slices show a stop, **press the stop first and keep it pressed** until
+the fault is found. Look for a Slice whose Nano has no power LED lit. If there is none, switch the Loaf
+off, take out half of the Slices, switch on and look again. Always switch the Loaf off before you move a
+Slice. Repeat with the half that fails until one is left.
 
 ## Power
 
@@ -69,13 +72,13 @@ warns you: F1 is an 8 A fuse and does not open between 6 and 8 A. The large ones
 | BUCK | 1.0 A | 3.0 A | 3 A out at full duty |
 | IOCT | 0.4 A | 2.1 A | field supply taken from the bus (JP1 at 2-3) |
 | USBP | 0.5 A | 1.4 A | four ports at their limits |
-| SERV | 0.3 A | 1.4 A | servos on the bus supply, 2 A at 6.1 V |
-| STPC | 0.2 A | 0.9 A | its motors have their own supply |
+| SERV | 0.3 A | 1.3 A | servos on the bus supply, 2 A at 6.1 V |
+| STPC | 0.2 A | 1.0 A | its motors have their own supply |
 | IAQM, FPSG | 0.5 A, 0.3 A | 0.6 A each | |
 
 Every other Slice takes 0.3 A or less. A PRTO or TEMP board takes what you build on it. The typical
 figures are estimates, and the worst ones are the Slices' own ratings plus their logic: none is
-measured. STEP and BUCK alone can reach 6 A. STEP, BUCK, DCMT and SERV reach 10.5 A at worst, 3.5 A
+measured. STEP and BUCK alone can reach 6 A. STEP, BUCK, DCMT and SERV reach 10.5 A at worst, 3.6 A
 typically: then feed STEP and DCMT from their own terminals.
 
 **Through a chain connector: 5 A** for all the loaves behind it. It carries +12V on two 3 A contacts,
