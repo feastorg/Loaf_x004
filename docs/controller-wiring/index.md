@@ -13,8 +13,8 @@ Its reference differs between board revisions (J2 on the design in
 `hardware/`), so the steps below go by the header's silkscreen labels and
 count positions along it in SI1 order.
 The Pi's I²C pins are 3.3 V. Through a level shifter, as below, the bus runs
-at 5 V, the level of the ATmega328P (Arduino Nano) Slices. Why, and what the
-bus level does without a shifter, is in SI1's
+at 5 V, the level of the ATmega328P (Arduino Nano) Slices. **This is the only
+supported wiring: do not wire a Pi straight to the Loaf.** Why is in SI1's
 [Logic levels and pull-ups](https://github.com/feastorg/bread-infra/blob/main/spec/slice/slice-interface-1.md#logic-levels-and-pull-ups).
 
 **Do not fit a Slice with 3.3 V parts on this bus.** A 5 V bus puts 5 V on
