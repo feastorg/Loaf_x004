@@ -69,9 +69,9 @@ Supply: 12 V ±10 % (10.8-13.2 V), centre positive, into J1 (Same Sky PJ-063AH, 
 18.5 V, so at 19 V it carries 2 to 7 A and turns 40 to 140 W into heat, in a part that can shed about
 5 W. A 90 W brick gives under 5 A, so F1 does not open.
 
-Continuous budget: **6 A** for the loaf and everything chained from it. That is 1.5 A per slot on
-average, or any mix that totals 6 A. The 8 A jack and fuse set the limit (the fuse at 75 % for
-continuous load).
+Continuous budget: **6 A** for the loaf and everything chained from it. There is no limit per slot: any
+mix that totals 6 A is fine. The 8 A jack and fuse set the limit (the fuse at 75 % for continuous
+load).
 
 **Add up the worst-case +12V current of every Slice, and keep the sum at 6 A or less.** Nothing else
 warns you: F1 is an 8 A fuse and does not open between 6 and 8 A. The large ones:
